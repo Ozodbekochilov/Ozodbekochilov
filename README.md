@@ -1,36 +1,85 @@
-Hi, I'm Ozodbek 👋
+# Hi, I'm Ozodbek 👋
 
-Python Developer • Data Analyst • AI Learner
+### Python Developer • Data Analyst • AI Learner
 
-Short professional introduction
+I'm a technology learner focused on building practical software, data analytics solutions, and AI-powered projects.
 
-🚀 What I'm Building
-   ├── Real-world automation
-   ├── Data analytics
-   ├── AI projects
-   └── Software systems
+I enjoy turning ideas into real projects using **Python, SQL, Power BI, and Artificial Intelligence**.
 
-🛠 Tech Stack
-   Python | SQL | Power BI | Git | etc.
+---
 
-📊 Data & Analytics
-   Power BI
-   SQL
-   Data Visualization
+## 🚀 What I'm Building
 
-🤖 AI & Machine Learning
-   Knowledge Engineering
-   Logical Reasoning
-   Machine Learning
+- 🐍 Python applications and automation
+- 📊 Data analytics and visualization solutions
+- 🗄️ SQL and database projects
+- 🤖 Artificial Intelligence projects
+- 🧠 Knowledge Engineering and logical reasoning systems
+- 💻 Practical software projects
 
-⭐ Featured Projects
-   1. Bank Data Analytics Pipeline
-   2. Power BI
-   3. KinoClub
-   4. Clinic
+---
 
-📚 Currently Learning
+## 🛠️ Technologies & Tools
 
-🎯 Direction / Goal
+### Programming
+- Python
+- SQL
+- C
+- C++
+- HTML
 
-📫 Connect
+### Data & Analytics
+- Power BI
+- SQL
+- Data Analysis
+- Data Visualization
+
+### AI
+- Artificial Intelligence
+- Machine Learning
+- Knowledge Engineering
+- Logic & Reasoning
+
+### Tools
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## ⭐ Featured Projects
+
+### 🏦 Bank Data Analytics Pipeline
+A data analytics project focused on processing and analyzing banking-related data.
+
+### 📊 Power BI
+Data analysis and visualization projects built with Power BI.
+
+### 🎬 KinoClub
+A web application project focused on movie-related functionality.
+
+### 🏥 Clinic
+A web-based project developed as part of my software development practice.
+
+---
+
+## 📚 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Python
+- SQL
+- Data Analytics
+- Software Engineering
+
+---
+
+## 🎯 My Direction
+
+My goal is to become a strong software and AI-focused developer by building real-world projects, improving my problem-solving skills, and continuously learning modern technologies.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, building, and connecting with other developers and technology enthusiasts.
